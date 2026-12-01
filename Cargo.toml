@@ -1,0 +1,13 @@
+[package]
+name = "avoc"
+version = "0.1.0"
+edition = "2024"
+autobins = false
+
+[[bin]]
+name = "day1a"
+path = "day_1/a.rs"
+
+[[bin]]
+name = "day1b"
+path = "day_1/b.rs"

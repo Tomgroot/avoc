@@ -2,3 +2,6 @@
 */test-input.txt
 */a.out
 */b.out
+/target
+Cargo.lock
+*/input*.txt
